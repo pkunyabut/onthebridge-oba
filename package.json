@@ -25,7 +25,7 @@
     "dependencies":  {
                          "@modelcontextprotocol/sdk":  "^1.32.1",
                          "exceljs":  "^4.4.0",
-                         "mammoth":  "^1.12.3",
+                         "mammoth":  "^1.13.1",
                          "pdfjs-dist":  "^6.3.289",
                          "zod":  "^4.6.7"
                      },
